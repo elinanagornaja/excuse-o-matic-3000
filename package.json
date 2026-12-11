@@ -1,0 +1,16 @@
+{
+  "name": "excuse-o-matic-3000",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generates hilarious excuses for everyday situations.",
+  "scripts": {
+    "build": "bun build src/app.ts --outfile public/app.js --target browser",
+    "start": "bun run build && bun serve.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.4.5",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Excuse-O-Matic 3000</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div id="confetti" class="confetti-layer" aria-hidden="true"></div>
+
+    <main class="wrap">
+      <header class="topbar">
+        <div class="brand">
+          <span class="robot" aria-hidden="true">🤖</span>
+          <div>
+            <h1>Excuse-O-Matic 3000</h1>
+            <p class="muted">Imaginative excuses, delivered on demand.</p>
+          </div>
+        </div>
+        <div class="toggles">
+          <button id="sound-toggle" class="pill-btn" type="button">🔊 Sound on</button>
+          <button id="theme-toggle" class="pill-btn" type="button">🌙 Dark</button>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>1. What happened? 🤔</h2>
+        <div id="categories" class="chips"></div>
+      </section>
+
+      <section class="card">
+        <h2>2. How convincing should it be?</h2>
+        <div class="intensity">
+          <div id="intensity-label" class="intensity-label">😇 Believable</div>
+          <input
+            id="intensity"
+            type="range"
+            min="0"
+            max="2"
+            step="1"
+            value="0"
+            aria-label="Excuse intensity"
+          />
+          <div class="scale">
+            <span>😇 Believable</span>
+            <span>🤔 Suspicious</span>
+            <span>🤪 Absolutely Ridiculous</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="generate-row">
+        <button id="generate-btn" class="big-btn" type="button">🎲 Generate My Excuse</button>
+        <button id="emergency-btn" class="emergency-btn" type="button">
+          🚨 Emergency Excuse (most ridiculous possible)
+        </button>
+      </section>
+
+      <section id="loading" class="card loading" hidden>
+        <div class="spinner" aria-hidden="true">🧠</div>
+        <p id="loading-text" role="status">Consulting the excuse department...</p>
+      </section>
+
+      <section id="output" class="card output" hidden>
+        <p id="excuse-tag" class="tag"></p>
+        <blockquote id="excuse-text" class="excuse-text"></blockquote>
+
+        <div class="meters">
+          <div class="meter-row">
+            <span>🧐 Believability</span>
+            <div class="bar"><div id="meter-believe" class="fill"></div></div>
+            <strong id="meter-believe-value">0%</strong>
+          </div>
+          <div class="meter-row">
+            <span>🎨 Creativity</span>
+            <div class="bar"><div id="meter-creative" class="fill creative"></div></div>
+            <strong id="meter-creative-value">0%</strong>
+          </div>
+          <div class="meter-row">
+            <span>👔 Chance Your Boss Believes It</span>
+            <div class="bar"><div id="meter-boss" class="fill boss"></div></div>
+            <strong id="meter-boss-value">0%</strong>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="copy-btn" type="button">📋 Copy Excuse</button>
+          <button id="try-again-btn" type="button">🔁 Try Again</button>
+          <button id="favorite-btn" type="button" aria-pressed="false">🤍 Save to Favorites</button>
+          <button id="share-btn" type="button">🔗 Share</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>⭐ Favorites</h2>
+        <ul id="favorites-list" class="favorites"></ul>
+        <p id="favorites-empty" class="muted">No favorites yet. Save an excuse you love!</p>
+      </section>
+
+      <footer>Made with 🤡, TypeScript and Bun. No excuses were harmed.</footer>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
