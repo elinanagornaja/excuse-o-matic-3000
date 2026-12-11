@@ -3,7 +3,7 @@
 // Edit and Write are not checked, since they don't read the file's existing contents for the user.
 
 const CREDENTIAL_NAME =
-  /^(\.env(\..+)?|\.credentials\.json|credentials(\.json)?|\.npmrc|\.netrc|id_rsa|id_ed25519|.+\.pem)$/;
+  /^(\.env(\..+)?|\.credentials\.json|credentials(\.json)?|.+\.credentials(\.json)?|\.npmrc|\.netrc|id_rsa|id_ed25519|.+\.pem)$/;
 const EXAMPLE_SUFFIX = /\.(example|sample|template)$/;
 const READ_TOOLS = new Set(["Read", "Grep", "Glob"]);
 const MESSAGE = "Reading credentials files is blocked by project policy.";
