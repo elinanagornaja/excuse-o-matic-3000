@@ -3,6 +3,8 @@
 A fun, playful web app that generates hilarious excuses for everyday situations.
 Written in TypeScript, run with Bun. No backend, no APIs, no API keys.
 
+![Excuse-O-Matic 3000 screenshot](docs/screenshot.png)
+
 ## Run it
 
 ```bash
